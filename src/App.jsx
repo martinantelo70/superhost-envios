@@ -1,0 +1,1 @@
+<Pega aquí el código React completo que te pasé en el canvas>
